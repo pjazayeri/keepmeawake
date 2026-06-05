@@ -1,0 +1,11 @@
+# Build artifacts
+KeepMeAwake.app/
+AppIcon.iconset/
+*.o
+*.swiftmodule
+
+# Vercel
+site/.vercel/
+
+# macOS
+.DS_Store
