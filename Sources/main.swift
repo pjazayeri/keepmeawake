@@ -125,7 +125,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                 button.title = " ∞"
             }
         } else {
-            let symbol = NSImage(systemSymbolName: "moon.zzz",
+            let symbol = NSImage(systemSymbolName: "cup.and.saucer",
                                  accessibilityDescription: "Sleep allowed")
             button.image = symbol
             button.title = ""
